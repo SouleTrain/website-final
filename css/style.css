@@ -1,0 +1,228 @@
+@font-face 
+{
+  font-family: 'Edo Sz';
+  src: url(../fonts/edo_sz/edosz.ttf) format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+body
+{
+    margin: 0;
+}
+html
+{
+    background-image: url(../images/backgroundimg.jpeg);
+    background-size: 100% auto;
+    background-position: center;
+    background-attachment: fixed;
+}
+h1
+{
+    font-family: 'edo sz', 'sans-serif';
+    -webkit-text-stroke: 5px black;
+    paint-order: stroke;
+    font-size: 6rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    text-wrap-mode: nowrap;
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: auto;
+    font-weight: normal;
+    background-image: url(../images/h1background.jpg);
+    background-size: cover;
+    background-position-y: -5rem;
+}
+header
+{
+    text-align: center;
+    color: white;
+    background-color: rgb(71, 71, 71);
+}
+h2
+{
+    text-align: center;
+    text-decoration: underline;
+}
+nav#navContainer
+{
+    display: flex;
+    justify-content: center;
+    border-top: solid black;
+    border-bottom: solid black;
+}
+a.nav
+{
+    width: 100%;
+    height: 100%;
+    border-right: solid black;
+}
+a.nav:last-child
+{
+    border-right: none;
+}
+.nav:hover
+{
+    background-color: black;
+}
+.nav:nth-child(odd)
+{
+    background-color: rgb(36, 36, 36);
+}
+.nav:nth-child(odd):hover
+{
+    background-color: black;
+}
+section
+{
+    border-style: solid;
+    border-top: none;
+    background-color: #2e2d2d;
+    margin-top: auto;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1352px;
+}
+a
+{
+    font-family: 'edo sz', 'sans-serif';
+    padding-bottom: 1rem;
+    padding-top: .75rem;
+    display: block;
+    text-decoration: none;
+}
+a:visited
+{
+    color: white;
+}
+a:link
+{
+    display: block;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+article
+{
+    font-size: large;
+    line-height: 2;
+    color: rgb(146, 146, 146);
+    font-family: 'merriweather', 'sans-serif';
+    padding-top: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: .2rem;
+    margin-inline: 1rem;
+}
+
+.icon
+{
+    vertical-align: middle;
+    width: 50px;
+    height: 35px;
+}
+
+a.iconLink
+{
+    height: 1rem;
+    width: auto;
+    display: inline;
+}
+
+footer
+{
+    margin-top: 20%;
+}
+.controller
+{
+    display: flex;
+    width: 75%;
+    justify-self: center;
+}
+#cover
+{
+    display: flex;
+    justify-self: center;
+    max-width: 100%;
+}
+.imageP
+{
+    overflow: auto;
+}
+.character
+{
+    float: right;
+    width: 300px;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+}
+.gimp
+{
+    width: 100px;
+    vertical-align: middle;
+}
+table
+{
+    border-collapse: collapse;
+    display: flex;
+    justify-content: center;
+    
+}
+td, th
+{
+    border: solid 1pt gray;
+    padding: 10pt;   
+}
+#twoButton
+{
+    text-wrap: nowrap;
+}
+.gif
+{
+    width: 100%;
+    max-width: 1350px;
+    height: auto;
+}
+.gifContainer
+{
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+p
+{
+    line-height: 2;
+}
+.buttonIcon
+{
+    vertical-align: middle;
+    width: 20px;
+    height: 20px;
+    margin-left: 4pt;
+    margin-right: 4pt;
+}
+.buttonIconLb
+{
+    vertical-align: middle;
+    width: 40px;
+    height: 20px;
+    margin-left: 4pt;
+    margin-right: 4pt;
+}
+.singleButton
+{
+    vertical-align: middle;
+    height: 30px;
+    margin-left: 8pt;
+}
+#bButton
+{
+    display: flex;
+    justify-self: center
+}
+#tanimura
+{
+    width: 200px;
+}
