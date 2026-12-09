@@ -229,6 +229,11 @@ p
     width: 200px;
 }
 
+#akiyama
+{
+    width: 200px;
+}
+
 @media screen and (max-width: 992px)
 {
     h1
