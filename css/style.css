@@ -151,6 +151,34 @@ footer
 {
     overflow: auto;
 }
+.playContainer
+{
+    position: relative;
+    z-index: 1;
+}
+.playCover
+{
+    position: relative;
+    width: 100%;
+    height: auto;
+    filter: brightness(40%);
+}
+.overlayed
+{
+    position: absolute;
+    inset: 0;
+    place-self: center;
+    width: 20%;
+}
+.overlayed:hover
+{
+    filter: saturate(400%) brightness(40%);
+    pointer-events: auto;
+}
+.playCover:hover
+{
+    filter: brightness(40%)
+}
 .character
 {
     float: right;
