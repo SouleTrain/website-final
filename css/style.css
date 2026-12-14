@@ -261,6 +261,10 @@ p
 {
     width: 200px;
 }
+#saejima
+{
+    width: 400px;
+}
 
 @media screen and (max-width: 992px)
 {

@@ -1,0 +1,6 @@
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QHe becomes connected to Yakuza through his career as a moneylender, having being saved by a Tojo clan member \"Hiroaki Arai\" from being mugged when he was homeless.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QGoing forward he feels a great loyalty and debt towards Arai.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QKiryu has the highest ceiling of any character, and is hailed as the Dragon of Dojima.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\Q, or Staminan Royale\\E$"}
+{"rule":"UNLIKELY_OPENING_PUNCTUATION","sentence":"^\\Q, or Staminan Royale\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QAfter learning that a hit he made on a rival \"Ueno Seiwa Clan\" was all a lie, he breaks out of prison.\\E$"}
