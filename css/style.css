@@ -304,6 +304,14 @@ label
     color: rgb(0, 110, 255);
     text-decoration: underline;
 }
+#submitButton
+{
+    background-color: #242424;
+    color: rgb(146, 146, 146);
+    border-radius: 10%;
+    border-style: solid;
+    border-color: rgb(146, 146, 146);
+}
 
 @media screen and (max-width: 1024px) 
 {
