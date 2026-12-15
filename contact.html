@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html id="contactPage" lang="en">
     <head>
         <meta charset="utf-8">
-        <title>Yakuza Showcase</title>
+        <title>Contact</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
@@ -23,3 +23,30 @@
                 <a class="nav" href="contact.html">Contact</a>
             </nav>
         </header>
+        <main>
+            <section>
+                <h2 class="characterTitle">Contact</h2>
+                <form method="post" action="https://webdevbasics.net/scripts/demo.php">
+                    <fieldset>
+                        <div id="email">
+                            <label id="emailLabel">Email :</label>
+                            <input id="emailArea" type="email" name="email">
+                        </div>
+                        <div id="comments">
+                            <label>Comment</label>
+                        </div>
+                        <div>
+                            <textarea id="commentsArea" required name="comment" cols="100" rows="4"></textarea>
+                        </div>
+                        <div>
+                            <input id="submitButton" type="submit">
+                        </div>
+                        <div>
+                        <a id="direct" href="mailto:test@gmail.com"> or Email Me Directly</a>
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>
